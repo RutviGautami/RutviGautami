@@ -1,6 +1,6 @@
 ### Hi, I'm Rutvi Gautami
 
-Computer Science & Engineering undergraduate at **Darshan University** (`8.64 CGPA`, Class of 2028) and **Teaching Assistant** for T-SQL and Data Structures.
+Computer Science & Engineering undergraduate at **Darshan University**
 
 Most of my work sits at the intersection of structured backend engineering and practical AI tooling — designing relational schemas and REST APIs that stay predictable under load, then wrapping them in responsive interfaces people actually enjoy using. Over the past year, mentoring undergraduates through SQL queries and pointer/tree debugging in lab sessions has sharpened how I write and review code myself.
 
